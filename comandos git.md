@@ -59,3 +59,10 @@ git push
 
 git push --set-upstream origin <nome de branch>
 ...
+
+# clonar repositório
+...
+
+git clone <link>
+...
+
