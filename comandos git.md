@@ -48,13 +48,13 @@ git remote -v
 git remote set-url origin <link>
 ...
 
-# subir atualizaçôes online
+# subir atualizações online
 ...
 
 git push
 ...
 
-# subir atulizôes online com branch nova
+# subir atualizações online com branch nova
 ...
 
 git push --set-upstream origin <nome de branch>
