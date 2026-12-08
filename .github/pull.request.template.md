@@ -9,5 +9,9 @@
 
 # checklist 
 - [ ] testei localmente
--[ ] atualizei minha branch com a master 
-- [ ] Não subir arquivos que deveriam estar no .gitignore
+- [ ] atualizei minha branch com a master 
+- [ ] Não subir arquivos que deveriam estar no .gitignore   
+
+# issues relacionadas
+
+closes #
