@@ -1,0 +1,21 @@
+# o comando "git init" 
+é para iniciar o repositório
+
+# o comando "git status"
+para ver o repositório
+
+# o comando " git add"
+para adicionar
+
+# o comando "git push"
+para upload
+
+# o comando " git pull"
+para baixar o commits online
+
+# o comando "git commit -m "Mensagem"
+para salvar o pacote
+
+# o comando " git config --global user.name "Name"
+git config --global user.email " email"
+para configurações inicias   
